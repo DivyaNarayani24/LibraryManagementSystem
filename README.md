@@ -338,7 +338,7 @@ This project is created for educational purposes as part of an internship assign
 
 ## 👨‍💻 Author
 
-**[Your Name]**
+G. Divya Narayani
 - GitHub: https://github.com/DivyaNarayani24
 - Email: dhivyanarayani24@gmail.com
 - LinkedIn: https://www.linkedin.com/in/divya-narayani-a90529290/
